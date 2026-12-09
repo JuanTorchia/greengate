@@ -1,7 +1,11 @@
 # GreenGate
 
+[![CI](https://github.com/JuanTorchia/greengate/actions/workflows/ci.yml/badge.svg)](https://github.com/JuanTorchia/greengate/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 Agent-driven embodied-carbon audit for construction Bills of Materials (BOMs),
 with human-in-the-loop approvals via **Auth0 CIBA**.
+
+**Result:** the repository validates the Prisma model, lint, and TypeScript boundary without credentials; live Auth0, Gemini, and Snowflake paths remain opt-in. See the [reproducible paths](examples/README.md).
 
 ## Why
 
